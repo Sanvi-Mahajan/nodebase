@@ -6,6 +6,9 @@ Nodebase is a workflow orchestration platform built with Next.js, TypeScript, tR
 
 ---
 
+<img width="1875" height="982" alt="image" src="https://github.com/user-attachments/assets/1ae3fb22-8785-499e-9971-b983192b8947" />
+
+
 ## Features
 
 - **DAG-Based Workflow Execution:** Organize interconnected workflow steps using directed acyclic graphs.
