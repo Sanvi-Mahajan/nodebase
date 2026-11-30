@@ -56,13 +56,6 @@ Nodebase is a workflow orchestration platform built with Next.js, TypeScript, tR
 - Inngest configuration
 - Required environment variables
 
-### Installation
-
-```bash
-git clone <YOUR_REPOSITORY_URL>
-cd <YOUR_REPOSITORY_DIRECTORY>
-npm install
-```
 
 **Author**
 Sanvi Mahajan ヽ(✿ﾟ▽ﾟ)ノ
