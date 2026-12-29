@@ -1,61 +1,36 @@
-# Nodebase
-
-**An Asynchronous Workflow Execution Engine for Multi-Step AI Pipelines**
-
-Nodebase is a workflow orchestration platform built with Next.js, TypeScript, tRPC, Inngest, Prisma, and PostgreSQL. It supports DAG-based workflow execution, asynchronous processing, dynamic template resolution, and secure credential management.
-
----
-
-<img width="1875" height="982" alt="image" src="https://github.com/user-attachments/assets/1ae3fb22-8785-499e-9971-b983192b8947" />
-
-
-## Features
-
-- **DAG-Based Workflow Execution:** Organize interconnected workflow steps using directed acyclic graphs.
-- **Asynchronous Processing:** Orchestrate background execution using Inngest.
-- **LLM Pipeline Orchestration:** Coordinate multi-step AI workflows and external LLM integrations.
-- **Dynamic Template Resolution:** Resolve variables and pass data between workflow steps.
-- **Secure Credential Management:** Encrypt third-party API credentials using AES-256 encryption.
-- **Type-Safe Backend:** Use tRPC, TypeScript, and Prisma for type-safe backend operations.
-- **Execution History:** Persist workflow execution metadata in PostgreSQL.
-- **Error Monitoring:** Integrate Sentry for error tracking and debugging.
-
----
-
-## Tech Stack
-
-- **Framework:** Next.js 15
-- **Language:** TypeScript
-- **API Layer:** tRPC
-- **Workflow Orchestration:** Inngest
-- **ORM:** Prisma
-- **Database:** Neon PostgreSQL
-- **Encryption:** AES-256
-- **Monitoring:** Sentry
-
----
-
-## Architecture
-
-1. **Workflow Configuration:** Define workflows and their execution steps.
-2. **API Layer:** Handle application operations through tRPC.
-3. **Execution Engine:** Coordinate asynchronous processing using Inngest.
-4. **Template Resolution:** Resolve variables and propagate intermediate results.
-5. **Credential Management:** Securely store and access third-party API credentials.
-6. **Persistence:** Store workflow data and execution history in PostgreSQL.
-7. **Monitoring:** Track application errors using Sentry.
-
----
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
-### Prerequisites
+First, run the development server:
 
-- Node.js
-- PostgreSQL database
-- Inngest configuration
-- Required environment variables
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-**Author**
-Sanvi Mahajan ヽ(✿ﾟ▽ﾟ)ノ
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
